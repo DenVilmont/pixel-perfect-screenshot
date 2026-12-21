@@ -1,0 +1,47 @@
+{
+  "title": "Proyectos",
+  "intro": "Galería de trabajos realizados. Se irá completando con fotografías reales y su descripción técnica.",
+  "demoNotice": "Las fichas que aparecen a continuación son ejemplos de demostración: muestran el formato de la galería y no corresponden a trabajos realizados por ED.",
+  "demoLabel": "Imagen de demostración",
+  "categories": [
+    { "id": "viviendas", "label": "Viviendas" },
+    { "id": "locales-oficinas", "label": "Locales y oficinas" },
+    { "id": "industrial", "label": "Industrial" },
+    { "id": "cuadros", "label": "Cuadros eléctricos" }
+  ],
+  "projects": [
+    {
+      "id": "ejemplo-cuadro",
+      "visible": true,
+      "demo": true,
+      "category": "cuadros",
+      "title": "Ficha de ejemplo: subcuadro de distribución",
+      "description": "Ejemplo de ficha para un cuadro eléctrico. Aquí se describirá el alcance del trabajo realizado.",
+      "technical": ["Tipo de cuadro y montaje", "Protecciones instaladas", "Canalización empleada"],
+      "image": "/images/projects/demo-1.jpg",
+      "imageAlt": "Imagen de demostración de un subcuadro eléctrico de superficie"
+    },
+    {
+      "id": "ejemplo-vivienda",
+      "visible": true,
+      "demo": true,
+      "category": "viviendas",
+      "title": "Ficha de ejemplo: instalación en vivienda",
+      "description": "Ejemplo de ficha para una instalación en vivienda. Aquí se describirá el alcance del trabajo realizado.",
+      "technical": ["Grado de electrificación", "Número de circuitos", "Tipo de canalización"],
+      "image": "/images/projects/demo-2.jpg",
+      "imageAlt": "Imagen de demostración de canalizaciones eléctricas en una vivienda en obra"
+    },
+    {
+      "id": "ejemplo-industrial",
+      "visible": true,
+      "demo": true,
+      "category": "industrial",
+      "title": "Ficha de ejemplo: distribución en nave industrial",
+      "description": "Ejemplo de ficha para una instalación industrial. Aquí se describirá el alcance del trabajo realizado.",
+      "technical": ["Potencia instalada", "Sistema de bandejas", "Secciones de cableado"],
+      "image": "/images/projects/demo-3.jpg",
+      "imageAlt": "Imagen de demostración de una bandeja de cableado en una nave industrial"
+    }
+  ]
+}

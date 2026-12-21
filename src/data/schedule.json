@@ -1,0 +1,15 @@
+{
+  "timezone": "Europe/Madrid",
+  "provisional": true,
+  "provisionalNote": "Horario provisional, pendiente de confirmación.",
+  "note": "Atención con cita previa.",
+  "days": [
+    { "day": "Lunes", "open": "08:00", "close": "18:00", "closed": false },
+    { "day": "Martes", "open": "08:00", "close": "18:00", "closed": false },
+    { "day": "Miércoles", "open": "08:00", "close": "18:00", "closed": false },
+    { "day": "Jueves", "open": "08:00", "close": "18:00", "closed": false },
+    { "day": "Viernes", "open": "08:00", "close": "18:00", "closed": false },
+    { "day": "Sábado", "open": "", "close": "", "closed": true },
+    { "day": "Domingo", "open": "", "close": "", "closed": true }
+  ]
+}

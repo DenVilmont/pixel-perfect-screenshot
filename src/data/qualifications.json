@@ -1,0 +1,49 @@
+{
+  "title": "Cualificación profesional",
+  "intro": "La información sobre experiencia, formación y habilitaciones se incorporará a medida que esté disponible y acreditada.",
+  "pendingLabel": "Pendiente de incorporar",
+  "items": [
+    {
+      "id": "experiencia",
+      "visible": true,
+      "title": "Experiencia profesional",
+      "description": "Trayectoria en el sector de las instalaciones eléctricas.",
+      "value": ""
+    },
+    {
+      "id": "titulaciones",
+      "visible": true,
+      "title": "Titulaciones",
+      "description": "Titulación oficial relacionada con la actividad.",
+      "value": ""
+    },
+    {
+      "id": "formacion",
+      "visible": true,
+      "title": "Formación especializada",
+      "description": "Cursos y formación técnica complementaria.",
+      "value": ""
+    },
+    {
+      "id": "ibte",
+      "visible": true,
+      "title": "Categoría especialista IBTE",
+      "description": "Categoría especialista de instalador en baja tensión prevista en el Reglamento Electrotécnico para Baja Tensión.",
+      "value": ""
+    },
+    {
+      "id": "registro",
+      "visible": true,
+      "title": "Registro de empresa instaladora",
+      "description": "Inscripción como empresa instaladora en baja tensión.",
+      "value": ""
+    },
+    {
+      "id": "seguro",
+      "visible": true,
+      "title": "Seguro de responsabilidad civil",
+      "description": "Póliza de responsabilidad civil de la actividad.",
+      "value": ""
+    }
+  ]
+}

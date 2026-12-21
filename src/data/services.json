@@ -1,0 +1,78 @@
+{
+  "title": "Servicios",
+  "intro": "Montaje, mantenimiento y renovación de instalaciones eléctricas de baja tensión para viviendas, comercios, oficinas e industria.",
+  "services": [
+    {
+      "id": "viviendas",
+      "order": 1,
+      "visible": true,
+      "title": "Instalaciones eléctricas en viviendas",
+      "description": "Instalaciones nuevas, reformas integrales y renovación de instalaciones antiguas en pisos y viviendas unifamiliares.",
+      "image": "/images/services/viviendas.jpg",
+      "imageAlt": "Cuadro eléctrico empotrado y toma de corriente en una vivienda en reforma"
+    },
+    {
+      "id": "locales-oficinas",
+      "order": 2,
+      "visible": true,
+      "title": "Instalaciones en locales comerciales y oficinas",
+      "description": "Adecuación eléctrica de locales, oficinas y espacios de pública concurrencia, coordinada con el resto de la obra.",
+      "image": "/images/services/locales.jpg",
+      "imageAlt": "Oficina diáfana con bandejas de cableado vistas en el techo"
+    },
+    {
+      "id": "industrial",
+      "order": 3,
+      "visible": true,
+      "title": "Instalaciones industriales de baja tensión",
+      "description": "Líneas de alimentación, canalizaciones y distribución eléctrica en naves, talleres e instalaciones productivas.",
+      "image": "/images/services/industrial.jpg",
+      "imageAlt": "Bandejas metálicas con cableado de potencia en una nave industrial"
+    },
+    {
+      "id": "cuadros",
+      "order": 4,
+      "visible": true,
+      "title": "Cuadros eléctricos y protecciones",
+      "description": "Montaje, ampliación y sustitución de cuadros de distribución, con protecciones seleccionadas para cada circuito.",
+      "image": "/images/services/cuadros.jpg",
+      "imageAlt": "Interior de un cuadro eléctrico con interruptores automáticos y cableado peinado"
+    },
+    {
+      "id": "verificaciones",
+      "order": 5,
+      "visible": true,
+      "title": "Verificaciones y mediciones eléctricas",
+      "description": "Comprobación de aislamiento, continuidad, diferenciales y resistencia de tierra con equipos de medida específicos.",
+      "image": "/images/services/mediciones.jpg",
+      "imageAlt": "Medición con un comprobador de instalaciones en los bornes de un cuadro eléctrico"
+    },
+    {
+      "id": "puestas-a-tierra",
+      "order": 6,
+      "visible": true,
+      "title": "Puestas a tierra",
+      "description": "Ejecución, mejora y medición de sistemas de puesta a tierra en edificios, locales e instalaciones industriales.",
+      "image": "/images/services/tierra.jpg",
+      "imageAlt": "Pica de puesta a tierra con conductor de cobre en una arqueta de registro"
+    },
+    {
+      "id": "mantenimiento",
+      "order": 7,
+      "visible": true,
+      "title": "Mantenimiento y reparación de averías eléctricas",
+      "description": "Mantenimiento programado, localización de averías y reparación de instalaciones existentes.",
+      "image": "/images/services/mantenimiento.jpg",
+      "imageAlt": "Electricista trabajando en un cuadro eléctrico mural"
+    },
+    {
+      "id": "boletines",
+      "order": 8,
+      "visible": true,
+      "title": "Boletines eléctricos (CIE) y legalización de instalaciones",
+      "description": "Certificado de Instalación Eléctrica y documentación técnica para altas, ampliaciones de potencia y legalizaciones.",
+      "image": "/images/services/boletines.jpg",
+      "imageAlt": "Esquema unifilar y documentación técnica sobre una mesa de trabajo"
+    }
+  ]
+}

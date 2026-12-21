@@ -1,0 +1,81 @@
+{
+  "name": "ED Instalaciones Eléctricas",
+  "shortName": "ED",
+  "descriptor": "Instalaciones Eléctricas",
+  "description": "Montaje, mantenimiento y renovación de instalaciones eléctricas de baja tensión en viviendas, locales comerciales e industrias de Madrid.",
+  "logo": {
+    "image": "",
+    "alt": "ED Instalaciones Eléctricas"
+  },
+  "contact": {
+    "phone": "",
+    "phoneDisplay": "",
+    "whatsapp": "",
+    "whatsappMessage": "Hola, me gustaría solicitar un presupuesto para una instalación eléctrica.",
+    "email": ""
+  },
+  "area": {
+    "primary": "Madrid y Comunidad de Madrid",
+    "secondary": "Desplazamientos a otras zonas de España previa consulta.",
+    "description": "ED trabaja de forma habitual en Madrid capital y en los municipios de la Comunidad de Madrid. Los trabajos fuera de la región se estudian caso por caso."
+  },
+  "legal": {
+    "ownerName": "",
+    "taxId": "",
+    "address": ""
+  },
+  "navigation": [
+    { "label": "Inicio", "to": "/" },
+    { "label": "Servicios", "to": "/servicios" },
+    { "label": "Proyectos", "to": "/proyectos" },
+    { "label": "Sobre ED", "to": "/sobre-ed" },
+    { "label": "Contacto", "to": "/contacto" }
+  ],
+  "footerLinks": [
+    { "label": "Aviso legal", "to": "/aviso-legal" },
+    { "label": "Política de privacidad", "to": "/politica-privacidad" }
+  ],
+  "hero": {
+    "eyebrow": "Baja tensión · Madrid",
+    "title": "Instalaciones eléctricas profesionales en Madrid",
+    "subtitle": "Montaje, mantenimiento y renovación de instalaciones eléctricas en viviendas, locales comerciales e industrias.",
+    "image": "/images/hero.jpg",
+    "imageAlt": "Sala técnica con cuadros eléctricos de distribución y bandejas de cableado ordenadas"
+  },
+  "highlights": [
+    { "title": "Baja tensión", "text": "Instalaciones nuevas, reformas y ampliaciones." },
+    { "title": "Vivienda, comercio e industria", "text": "Particulares, oficinas, constructoras y naves." },
+    { "title": "Madrid y Comunidad de Madrid", "text": "Otras zonas de España, previa consulta." }
+  ],
+  "intro": {
+    "eyebrow": "Presentación",
+    "title": "Trabajo eléctrico planificado, ordenado y documentado",
+    "paragraphs": [
+      "ED es una actividad profesional independiente especializada en instalaciones eléctricas de baja tensión. Cada trabajo se plantea con criterio técnico: se estudia la instalación, se define el alcance y se ejecuta conforme a la normativa aplicable.",
+      "El servicio está orientado a particulares, comercios, oficinas, constructoras e industrias que necesitan una instalación segura, bien ejecutada y fácil de mantener."
+    ],
+    "points": [
+      "Estudio previo de cada instalación",
+      "Ejecución conforme al Reglamento Electrotécnico para Baja Tensión",
+      "Cuadros y cableado ordenados e identificados",
+      "Verificación y mediciones al finalizar el trabajo"
+    ]
+  },
+  "about": {
+    "title": "Sobre ED",
+    "lead": "Una actividad profesional independiente especializada en instalaciones eléctricas de baja tensión.",
+    "image": "/images/sobre.jpg",
+    "imageAlt": "Maletín de herramientas de electricista con destornilladores aislados sobre un banco de trabajo",
+    "paragraphs": [
+      "ED nace con un planteamiento sencillo: hacer instalaciones eléctricas con rigor técnico, de forma ordenada y con una comunicación clara con el cliente en cada fase del trabajo.",
+      "La actividad se centra en el montaje, el mantenimiento y la renovación de instalaciones de baja tensión en viviendas, locales comerciales, oficinas e instalaciones industriales.",
+      "No es un servicio de reparaciones rápidas ni de urgencias. Cada encargo se estudia, se presupuesta y se ejecuta con planificación."
+    ],
+    "principles": [
+      { "title": "Precisión técnica", "text": "Dimensionado, protecciones y ejecución ajustados a cada instalación." },
+      { "title": "Seguridad", "text": "La protección de las personas y de los equipos es el criterio principal de cada decisión." },
+      { "title": "Orden y documentación", "text": "Instalaciones identificadas y fáciles de mantener en el futuro." },
+      { "title": "Trato directo", "text": "Quien valora el trabajo es quien lo ejecuta y responde de él." }
+    ]
+  }
+}

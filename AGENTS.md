@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Content lives in `src/data/*.json` (site, services, schedule, announcements, projects, qualifications) and is read only through `src/lib/content.ts`; components never hard-code content, so the site can be edited from GitHub without touching components.
+- No backend: no database, auth, analytics, non-essential cookies or third-party requests (Manrope is self-hosted from `public/fonts`), because the site must stay portable to static hosting.
+- Images are source-controlled under `public/images/` and referenced by path from the JSON files, not as CDN asset pointers, so they work on any host.
+- Time-dependent logic (announcements) uses Europe/Madrid wall-clock time via `src/lib/announcements.ts` and renders client-side only.

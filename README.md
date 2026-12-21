@@ -1,29 +1,27 @@
-# Welcome to your Lovable project
+# ED Instalaciones Eléctricas
 
-This project was built with [Lovable](https://lovable.dev).
+Web corporativa de ED Instalaciones Eléctricas (Madrid). React, TypeScript y Vite (TanStack Start).
 
-## Build with Lovable
+## Editar el contenido
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Todo el contenido está en `src/data/` y se puede modificar desde GitHub sin tocar los componentes:
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+| Archivo | Contenido |
+| --- | --- |
+| `site.json` | Nombre, logotipo, teléfono, WhatsApp, correo, zona de actuación, datos legales, navegación y textos de Inicio y Sobre ED |
+| `services.json` | Servicios. `order` cambia el orden y `visible: false` oculta una tarjeta |
+| `projects.json` | Categorías y proyectos. `demo: true` añade la etiqueta "Imagen de demostración" |
+| `qualifications.json` | Experiencia, titulaciones y habilitaciones. Un `value` vacío se muestra como pendiente |
+| `schedule.json` | Horario de atención. `provisional: false` quita la nota de horario provisional |
+| `announcements.json` | Avisos (vacaciones, festivos, cierres). Solo se muestran con `active: true` y entre `start` y `end`, en hora de Madrid. Fechas como `2027-08-09` o `2027-12-24T14:00` |
 
-## Development
+Las imágenes están en `public/images/` y se referencian por su ruta, por ejemplo `/images/services/cuadros.jpg`.
+Para usar el logotipo oficial, súbelo a `public/images/` e indica su ruta en `site.json` › `logo.image`.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Desarrollo
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+bun install
+bun run dev
+bun run test
+```
