@@ -90,6 +90,7 @@ with TemporaryDirectory() as tmp:
             form = page.locator("#presupuesto")
             expect(form.get_by_role("heading", name="Solicitar presupuesto")).to_be_in_viewport()
             selector = form.get_by_role("combobox", name="Servicio")
+            before = selector.bounding_box()
             selector.click()
             long_option = page.get_by_role("option").filter(has_text="Boletines eléctricos")
             expect(long_option).to_be_visible()
@@ -98,6 +99,12 @@ with TemporaryDirectory() as tmp:
             if width == 390:
                 page.screenshot(path=str(OUT / "390-services-dropdown.png"))
             long_option.click()
+            expect(selector).to_contain_text("Boletines eléctricos")
+            after = selector.bounding_box()
+            form_box = form.bounding_box()
+            assert before and after and form_box
+            assert abs(before["width"] - after["width"]) <= 1, f"{width}px selector width changed: {before} -> {after}"
+            assert after["x"] >= form_box["x"] - 1 and after["x"] + after["width"] <= form_box["x"] + form_box["width"] + 1, f"{width}px selector outside form"
             no_overflow(page, f"{width}px long selected service")
             selector.click()
             page.get_by_role("option", name="Otro", exact=True).click()
