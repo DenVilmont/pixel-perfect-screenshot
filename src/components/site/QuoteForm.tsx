@@ -61,6 +61,7 @@ export function QuoteForm() {
                   {service.title}
                 </SelectItem>
               ))}
+              <SelectItem value="otro">Otro</SelectItem>
             </SelectContent>
           </Select>
         </div>
