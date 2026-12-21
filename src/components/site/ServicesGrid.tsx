@@ -28,7 +28,7 @@ function ServiceCard({ service }: { service: Service }) {
               ))}
             </ul>
           </details>
-        ) : null
+        ) : null}
       </div>
     </li>
   );
