@@ -8,7 +8,7 @@ export function Logo({ onDark = false, className }: { onDark?: boolean; classNam
     <Link
       to="/"
       aria-label={`${site.name}, inicio`}
-      className={cn("inline-flex shrink-0 items-center gap-3", className)}
+      className={cn("inline-flex shrink-0 items-center gap-2 sm:gap-3", className)}
     >
       {site.logo.image ? (
         <img
@@ -16,7 +16,7 @@ export function Logo({ onDark = false, className }: { onDark?: boolean; classNam
           alt={site.logo.alt}
           width={480}
           height={236}
-          className={cn("h-11 w-auto shrink-0 object-contain", onDark && "rounded-sm bg-white p-1")}
+          className={cn("h-9 w-auto shrink-0 object-contain sm:h-11", onDark && "rounded-sm bg-white p-1")}
         />
       ) : (
         <span
@@ -32,7 +32,7 @@ export function Logo({ onDark = false, className }: { onDark?: boolean; classNam
       <span
         aria-hidden="true"
         className={cn(
-          "text-[0.8rem] leading-tight font-bold tracking-wide uppercase",
+          "text-xs leading-tight sm:text-[0.8rem] font-bold tracking-wide uppercase",
           onDark ? "text-primary-foreground" : "text-foreground",
         )}
       >

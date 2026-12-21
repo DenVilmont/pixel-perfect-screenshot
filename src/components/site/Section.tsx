@@ -69,10 +69,10 @@ export function PageHeader({
   const showEyebrow = eyebrow.toLocaleLowerCase("es") !== title.toLocaleLowerCase("es");
   return (
     <section className="border-b bg-secondary">
-      <div className="container-page py-9 md:py-12">
+      <div className="container-page py-7 md:py-12">
         {showEyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
         <h1
-          className={cn("max-w-3xl text-4xl leading-tight font-extrabold md:text-5xl", showEyebrow && "mt-4")}
+          className={cn("max-w-3xl text-3xl leading-tight sm:text-4xl font-extrabold md:text-5xl", showEyebrow && "mt-4")}
         >
           {title}
         </h1>

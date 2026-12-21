@@ -19,54 +19,54 @@ const clientTypes = ["Particular", "Comercio", "Oficina", "Constructora", "Indus
 export function QuoteForm() {
   return (
     <form onSubmit={(event) => event.preventDefault()} noValidate className="grid gap-5">
-      <div className="grid gap-5 sm:grid-cols-2">
-        <div className="grid gap-2">
+      <div className="grid min-w-0 gap-5 sm:grid-cols-2">
+        <div className="grid min-w-0 gap-2">
           <Label htmlFor="quote-name">Nombre y apellidos</Label>
           <Input id="quote-name" name="name" autoComplete="name" className="h-11" />
         </div>
-        <div className="grid gap-2">
+        <div className="grid min-w-0 gap-2">
           <Label htmlFor="quote-phone">Teléfono</Label>
           <Input id="quote-phone" name="phone" type="tel" autoComplete="tel" className="h-11" />
         </div>
       </div>
-      <div className="grid gap-2">
+      <div className="grid min-w-0 gap-2">
         <Label htmlFor="quote-email">Correo electrónico</Label>
         <Input id="quote-email" name="email" type="email" autoComplete="email" className="h-11" />
       </div>
-      <div className="grid gap-5 sm:grid-cols-2">
-        <div className="grid gap-2">
+      <div className="grid min-w-0 gap-5 sm:grid-cols-2">
+        <div className="grid min-w-0 gap-2">
           <Label htmlFor="quote-client">Tipo de cliente</Label>
           <Select name="clientType">
-            <SelectTrigger id="quote-client" className="h-11 w-full">
+            <SelectTrigger id="quote-client" className="h-auto min-h-11 w-full min-w-0 whitespace-normal text-left text-base md:text-sm [&>span]:line-clamp-none [&>span]:min-w-0 [&>svg]:shrink-0">
               <SelectValue placeholder="Selecciona una opción" />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent className="w-[var(--radix-select-trigger-width)] min-w-0 max-w-[calc(100vw-2rem)]">
               {clientTypes.map((type) => (
-                <SelectItem key={type} value={type}>
+                <SelectItem className="min-h-11 whitespace-normal break-words" key={type} value={type}>
                   {type}
                 </SelectItem>
               ))}
             </SelectContent>
           </Select>
         </div>
-        <div className="grid gap-2">
+        <div className="grid min-w-0 gap-2">
           <Label htmlFor="quote-service">Servicio</Label>
           <Select name="service">
-            <SelectTrigger id="quote-service" className="h-11 w-full">
+            <SelectTrigger id="quote-service" className="h-auto min-h-11 w-full min-w-0 whitespace-normal text-left text-base md:text-sm [&>span]:line-clamp-none [&>span]:min-w-0 [&>svg]:shrink-0">
               <SelectValue placeholder="Selecciona un servicio" />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent className="w-[var(--radix-select-trigger-width)] min-w-0 max-w-[calc(100vw-2rem)]">
               {services.map((service) => (
-                <SelectItem key={service.id} value={service.id}>
+                <SelectItem className="min-h-11 whitespace-normal break-words" key={service.id} value={service.id}>
                   {service.title}
                 </SelectItem>
               ))}
-              <SelectItem value="otro">Otro</SelectItem>
+              <SelectItem className="min-h-11" value="otro">Otro</SelectItem>
             </SelectContent>
           </Select>
         </div>
       </div>
-      <div className="grid gap-2">
+      <div className="grid min-w-0 gap-2">
         <Label htmlFor="quote-message">Descripción del trabajo</Label>
         <Textarea
           id="quote-message"

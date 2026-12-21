@@ -7,7 +7,7 @@ export function ContactCta() {
   return (
     <section className="py-12 md:py-16">
       <div className="container-page">
-        <div className="reveal grid gap-12 rounded-md bg-primary p-6 text-primary-foreground md:p-10 lg:grid-cols-2">
+        <div className="reveal grid min-w-0 gap-8 rounded-md bg-primary p-4 sm:p-6 text-primary-foreground md:p-10 lg:grid-cols-2">
           <div>
             <Eyebrow onDark>Contacto</Eyebrow>
             <h2 className="mt-4 text-3xl leading-tight font-extrabold md:text-4xl">
@@ -16,9 +16,9 @@ export function ContactCta() {
             <p className="mt-4 max-w-md text-lg leading-relaxed text-primary-foreground/75">
               Describe el trabajo y recibirás una valoración técnica y un presupuesto detallado.
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <QuoteButton />
-              <WhatsAppButton variant="onDark" />
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <QuoteButton className="min-h-12 whitespace-normal px-3 sm:px-6" />
+              <WhatsAppButton variant="onDark" className="min-h-12 whitespace-normal px-3 sm:px-6" />
             </div>
           </div>
           <ContactDetails onDark />

@@ -42,16 +42,16 @@ function Index() {
           className="absolute inset-0 -z-20 size-full object-cover"
         />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-primary/65" />
-        <div className="container-page py-20 md:py-28 lg:py-36">
+        <div className="container-page py-12 sm:py-20 md:py-28 lg:py-36">
           <div className="max-w-3xl">
             <Eyebrow onDark>{hero.eyebrow}</Eyebrow>
-            <h1 className="mt-6 text-4xl leading-[1.08] font-extrabold sm:text-5xl lg:text-6xl">
+            <h1 className="mt-5 text-3xl leading-[1.12] min-[375px]:text-4xl font-extrabold sm:text-5xl lg:text-6xl">
               {hero.title}
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-primary-foreground/85 md:text-xl">
+            <p className="mt-4 max-w-2xl text-base sm:text-lg leading-relaxed text-primary-foreground/85 md:text-xl">
               {hero.subtitle}
             </p>
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-7 flex flex-col gap-3 sm:mt-10 sm:flex-row">
               <QuoteButton />
               <WhatsAppButton variant="onDark" />
             </div>

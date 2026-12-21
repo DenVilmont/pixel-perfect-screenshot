@@ -20,7 +20,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b bg-background/95 backdrop-blur-sm">
-      <div className="container-page flex h-18 items-center justify-between gap-6">
+      <div className="container-page flex h-18 items-center justify-between gap-2 sm:gap-6">
         <Logo />
 
         <nav aria-label="Navegación principal" className="hidden lg:block">
@@ -48,16 +48,16 @@ export function Header() {
           <QuoteButton size="default" className="hidden sm:inline-flex" />
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon-lg" className="lg:hidden" aria-label="Abrir menú">
+              <Button variant="ghost" size="icon-lg" className="size-11 shrink-0 lg:hidden" aria-label="Abrir menú">
                 <Menu aria-hidden="true" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[min(20rem,85vw)]">
+            <SheetContent side="right" className="w-[min(20rem,90vw)] overflow-y-auto p-4 sm:p-6">
               <SheetHeader>
                 <SheetTitle>Menú</SheetTitle>
                 <SheetDescription className="sr-only">Navegación del sitio</SheetDescription>
               </SheetHeader>
-              <nav aria-label="Navegación móvil" className="px-4">
+              <nav aria-label="Navegación móvil" className="px-0 sm:px-2">
                 <ul className="flex flex-col">
                   {site.navigation.map((item) => (
                     <li key={item.to} className="border-b">
@@ -65,7 +65,7 @@ export function Header() {
                         to={item.to}
                         activeOptions={{ exact: item.to === "/" }}
                         onClick={() => setOpen(false)}
-                        className="block py-4 text-base font-semibold text-foreground"
+                        className="block min-h-12 py-4 text-base font-semibold text-foreground"
                         activeProps={{ "aria-current": "page" }}
                       >
                         {item.label}
@@ -74,7 +74,7 @@ export function Header() {
                   ))}
                 </ul>
                 <div className="mt-6" onClick={() => setOpen(false)}>
-                  <QuoteButton size="lg" className="w-full" />
+                  <QuoteButton size="lg" className="min-h-11 w-full px-3" />
                 </div>
               </nav>
             </SheetContent>

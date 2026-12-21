@@ -22,7 +22,7 @@ export const Route = createFileRoute("/proyectos")({
 });
 
 const chip =
-  "inline-flex h-10 items-center rounded-sm border px-4 text-sm font-semibold transition-colors";
+  "inline-flex min-h-11 items-center rounded-sm border px-4 text-sm font-semibold transition-colors";
 
 function ProjectsPage() {
   const { categoria } = Route.useSearch();

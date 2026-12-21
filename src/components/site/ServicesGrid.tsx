@@ -18,11 +18,11 @@ function ServiceCard({ service }: { service: Service }) {
         <h3 className="text-lg leading-snug font-bold">{service.title}</h3>
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{service.description}</p>
         {service.details?.length ? (
-          <details className="mt-4 border-t pt-3">
-            <summary className="cursor-pointer text-sm font-bold text-primary hover:underline">
+          <details className="mt-4 border-t">
+            <summary className="min-h-11 cursor-pointer py-3 text-sm font-bold text-primary hover:underline">
               {servicesContent.detailsLabel}
             </summary>
-            <ul className="mt-3 list-disc space-y-2 pl-4 text-sm leading-relaxed text-muted-foreground">
+            <ul className="mt-1 list-disc space-y-2 pl-4 text-sm leading-relaxed text-muted-foreground">
               {service.details.map((detail) => (
                 <li key={detail}>{detail}</li>
               ))}

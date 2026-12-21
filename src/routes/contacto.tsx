@@ -28,8 +28,8 @@ function ContactPage() {
         intro="Explica qué instalación necesitas y recibirás una valoración técnica y un presupuesto."
       />
       <section className="py-10 md:py-14">
-        <div className="container-page grid gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-          <div className="grid content-start gap-12">
+        <div className="container-page grid min-w-0 gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-20">
+          <div className="order-2 grid min-w-0 content-start gap-10 lg:order-1">
             <div>
               <h2 className="mb-6 text-2xl font-extrabold">Datos de contacto</h2>
               <ContactDetails />
@@ -43,7 +43,7 @@ function ContactPage() {
               <ScheduleTable />
             </div>
           </div>
-          <div id="presupuesto" className="scroll-mt-28 rounded-md border p-6 md:p-10">
+          <div id="presupuesto" className="order-1 min-w-0 scroll-mt-24 rounded-md border p-4 sm:p-6 md:p-10 lg:order-2">
             <h2 className="text-2xl font-extrabold">Solicitar presupuesto</h2>
             <p className="mt-2 mb-8 text-muted-foreground">
               Indica el tipo de trabajo y los datos básicos de la instalación.
