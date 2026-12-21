@@ -1,44 +1,53 @@
 {
   "title": "Servicios",
-  "intro": "Montaje, mantenimiento y renovación de instalaciones eléctricas de baja tensión para viviendas, comercios, oficinas e industria.",
+  "intro": "Instalaciones nuevas, reformas, ampliaciones y mantenimiento de baja tensión en Madrid y la Comunidad de Madrid. Cada trabajo se define según las necesidades del inmueble y la documentación técnica aplicable.",
   "services": [
     {
       "id": "viviendas",
       "order": 1,
       "visible": true,
       "title": "Instalaciones eléctricas en viviendas",
-      "description": "Instalaciones nuevas, reformas integrales y renovación de instalaciones antiguas en pisos y viviendas unifamiliares.",
+      "description": "Instalaciones nuevas y renovación eléctrica de pisos y viviendas unifamiliares, adaptadas a su uso y a las necesidades de cada hogar.",
       "image": "/images/services/viviendas.webp",
       "imageAlt": "Cuadro eléctrico empotrado y toma de corriente en una vivienda en reforma",
       "details": [
-        "Renovación de cableado, canalizaciones y circuitos.",
-        "Nuevos puntos de alimentación y adaptación de cuadros eléctricos."
+        "Reforma parcial o integral del cableado, canalizaciones y circuitos.",
+        "Instalación de circuitos de alumbrado, tomas de corriente y líneas dedicadas.",
+        "Ampliación de puntos eléctricos y adecuación de instalaciones existentes.",
+        "Revisión y adaptación del cuadro, protecciones y puesta a tierra.",
+        "Comprobaciones eléctricas al finalizar los trabajos."
       ]
     },
     {
       "id": "locales-oficinas",
       "order": 2,
       "visible": true,
-      "title": "Instalaciones en locales comerciales y oficinas",
-      "description": "Adecuación eléctrica de locales, oficinas y espacios de pública concurrencia, coordinada con el resto de la obra.",
+      "title": "Instalaciones eléctricas en locales comerciales y oficinas",
+      "description": "Montaje y reforma de instalaciones de baja tensión en tiendas, oficinas y otros locales, teniendo en cuenta la actividad, la distribución y los equipos previstos.",
       "image": "/images/services/locales.webp",
       "imageAlt": "Oficina diáfana con bandejas de cableado vistas en el techo",
       "details": [
-        "Distribución eléctrica para espacios comerciales y de trabajo.",
-        "Adecuación de circuitos y protecciones según el uso de la instalación."
+        "Instalaciones para apertura, reforma o cambio de distribución del local.",
+        "Canalizaciones, cableado y circuitos de alimentación para puestos de trabajo y equipos.",
+        "Cuadros de distribución, protecciones y circuitos de alumbrado y fuerza.",
+        "Adaptación de la instalación a nuevas necesidades de potencia y uso.",
+        "Adecuación a los requisitos específicos del local según su actividad y documentación técnica."
       ]
     },
     {
       "id": "industrial",
       "order": 3,
       "visible": true,
-      "title": "Instalaciones industriales de baja tensión",
-      "description": "Líneas de alimentación, canalizaciones y distribución eléctrica en naves, talleres e instalaciones productivas.",
+      "title": "Instalaciones eléctricas industriales de baja tensión",
+      "description": "Montaje, ampliación y renovación de redes interiores de distribución en naves, almacenes y talleres, con especial atención al trazado, la identificación y la protección de los circuitos.",
       "image": "/images/services/industrial.webp",
       "imageAlt": "Bandejas metálicas con cableado de potencia en una nave industrial",
       "details": [
-        "Montaje de líneas de baja tensión y bandejas portacables.",
-        "Distribución eléctrica y protecciones según las necesidades de la instalación."
+        "Montaje de bandejas portacables, tubos y otras canalizaciones eléctricas.",
+        "Tendido y conexionado de líneas de alimentación y distribución de baja tensión.",
+        "Instalación y ampliación de cuadros de distribución y circuitos de fuerza.",
+        "Alimentación eléctrica de equipos y zonas de trabajo según la documentación del proyecto.",
+        "Ordenación e identificación del cableado y verificaciones de los trabajos ejecutados."
       ]
     },
     {
@@ -46,12 +55,15 @@
       "order": 4,
       "visible": true,
       "title": "Cuadros eléctricos y protecciones",
-      "description": "Montaje, ampliación y sustitución de cuadros de distribución, con protecciones seleccionadas para cada circuito.",
+      "description": "Montaje, sustitución y ampliación de cuadros eléctricos para viviendas, comercios e industria, con protecciones adecuadas a los circuitos y a las características de la instalación.",
       "image": "/images/services/cuadros.webp",
       "imageAlt": "Interior de un cuadro eléctrico con interruptores automáticos y cableado peinado",
       "details": [
-        "Sustitución y ampliación de cuadros existentes.",
-        "Identificación de circuitos y selección de protecciones."
+        "Montaje de cuadros nuevos y sustitución de cuadros deteriorados u obsoletos.",
+        "Instalación de protecciones magnetotérmicas, diferenciales y contra sobretensiones, según proceda.",
+        "Ampliación y reorganización de circuitos existentes.",
+        "Conexionado, ordenación del cableado e identificación de circuitos.",
+        "Comprobación del funcionamiento de las protecciones instaladas."
       ]
     },
     {
@@ -59,38 +71,47 @@
       "order": 5,
       "visible": true,
       "title": "Verificaciones y mediciones eléctricas",
-      "description": "Comprobación de aislamiento, continuidad, diferenciales y resistencia de tierra con equipos de medida específicos.",
+      "description": "Comprobaciones técnicas de instalaciones nuevas o existentes para conocer su estado, detectar posibles deficiencias y verificar los parámetros eléctricos que correspondan.",
       "image": "/images/services/mediciones.webp",
       "imageAlt": "Medición con un comprobador de instalaciones en los bornes de un cuadro eléctrico",
       "details": [
-        "Mediciones de continuidad y aislamiento.",
-        "Comprobación de protecciones diferenciales y puesta a tierra, según corresponda."
+        "Continuidad de los conductores de protección y conexiones equipotenciales.",
+        "Medición de la resistencia de aislamiento.",
+        "Comprobación de las protecciones diferenciales.",
+        "Medición de la resistencia de puesta a tierra.",
+        "Comprobación de la impedancia de bucle y otras verificaciones aplicables al tipo de instalación."
       ]
     },
     {
       "id": "puestas-a-tierra",
       "order": 6,
       "visible": true,
-      "title": "Puestas a tierra",
-      "description": "Ejecución, mejora y medición de sistemas de puesta a tierra en edificios, locales e instalaciones industriales.",
+      "title": "Instalaciones de puesta a tierra",
+      "description": "Ejecución, renovación y comprobación de sistemas de puesta a tierra para viviendas, locales y naves industriales, según las características de cada instalación.",
       "image": "/images/services/tierra.webp",
       "imageAlt": "Pica de puesta a tierra con conductor de cobre en una arqueta de registro",
       "details": [
-        "Instalación y mejora de sistemas de tierra.",
-        "Medición de la resistencia de tierra y revisión de conexiones."
+        "Instalación y mejora de electrodos de tierra, como picas, cuando sean adecuados.",
+        "Montaje de arquetas, conexiones y conductores de puesta a tierra.",
+        "Revisión de conductores de protección y conexiones equipotenciales.",
+        "Medición de la resistencia de tierra y valoración del estado de las conexiones.",
+        "Corrección de deficiencias detectadas en sistemas existentes."
       ]
     },
     {
       "id": "mantenimiento",
       "order": 7,
       "visible": true,
-      "title": "Mantenimiento y reparación de averías eléctricas",
-      "description": "Mantenimiento programado, localización de averías y reparación de instalaciones existentes.",
+      "title": "Mantenimiento eléctrico y reparación de averías",
+      "description": "Mantenimiento programado y diagnóstico de incidencias en instalaciones de baja tensión, orientados a detectar deficiencias, corregir fallos y conservar la instalación en buen estado.",
       "image": "/images/services/mantenimiento.webp",
       "imageAlt": "Electricista trabajando en un cuadro eléctrico mural",
       "details": [
-        "Diagnóstico de problemas eléctricos en instalaciones existentes.",
-        "Reparación y mantenimiento programado, según el alcance del trabajo."
+        "Revisión de cuadros, protecciones, líneas y conexiones.",
+        "Localización de fallos de suministro, disparos de protecciones y defectos de aislamiento.",
+        "Reparación o sustitución de componentes deteriorados de la instalación.",
+        "Adecuación de circuitos y corrección de deficiencias detectadas en revisiones.",
+        "Mantenimiento preventivo y correctivo, previa valoración y planificación del trabajo."
       ]
     },
     {
@@ -98,12 +119,15 @@
       "order": 8,
       "visible": true,
       "title": "Boletines eléctricos (CIE) y legalización de instalaciones",
-      "description": "Certificado de Instalación Eléctrica y documentación técnica para altas, ampliaciones de potencia y legalizaciones.",
+      "description": "Revisión de instalaciones y preparación de la documentación necesaria para su certificación y puesta en servicio. El CIE se emite cuando proceda, tras comprobar el cumplimiento de los requisitos aplicables.",
       "image": "/images/services/boletines.webp",
       "imageAlt": "Esquema unifilar y documentación técnica sobre una mesa de trabajo",
       "details": [
-        "Revisión de la instalación y documentación aplicable.",
-        "Emisión del CIE y tramitación de la legalización cuando proceda, según la habilitación y los requisitos de la instalación."
+        "Valoración de los requisitos para altas de suministro, cambios de potencia, reformas y regularización de instalaciones.",
+        "Revisión técnica y verificaciones de la instalación.",
+        "Identificación y corrección de deficiencias antes de certificar, cuando sea necesario.",
+        "Preparación de la memoria técnica de diseño cuando corresponda y emisión del Certificado de Instalación Eléctrica (CIE) dentro del alcance de la habilitación.",
+        "Tramitación de la documentación ante la EICI cuando proceda e identificación de los casos que requieren proyecto técnico o inspección de un organismo de control."
       ]
     }
   ],
