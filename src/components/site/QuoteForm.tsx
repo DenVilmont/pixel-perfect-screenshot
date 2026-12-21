@@ -33,12 +33,12 @@ export function QuoteForm() {
         <Label htmlFor="quote-email">Correo electrónico</Label>
         <Input id="quote-email" name="email" type="email" autoComplete="email" className="h-11" />
       </div>
-      <div className="grid min-w-0 gap-5 sm:grid-cols-2">
+      <div className="grid min-w-0 items-start gap-5 sm:grid-cols-[9.5rem_minmax(0,1fr)]">
         <div className="grid min-w-0 gap-2">
           <Label htmlFor="quote-client">Tipo de cliente</Label>
           <Select name="clientType">
             <SelectTrigger id="quote-client" className="h-auto min-h-11 w-full min-w-0 whitespace-normal text-left text-base md:text-sm [&>span]:line-clamp-none [&>span]:min-w-0 [&>svg]:shrink-0">
-              <SelectValue placeholder="Selecciona una opción" />
+              <SelectValue placeholder="Selecciona" />
             </SelectTrigger>
             <SelectContent className="w-[var(--radix-select-trigger-width)] min-w-0 max-w-[calc(100vw-2rem)]">
               {clientTypes.map((type) => (
@@ -57,11 +57,11 @@ export function QuoteForm() {
             </SelectTrigger>
             <SelectContent className="w-[var(--radix-select-trigger-width)] min-w-0 max-w-[calc(100vw-2rem)]">
               {services.map((service) => (
-                <SelectItem className="min-h-11 whitespace-normal break-words" key={service.id} value={service.id}>
+                <SelectItem className="min-h-11 whitespace-normal break-words sm:min-h-9" key={service.id} value={service.id}>
                   {service.title}
                 </SelectItem>
               ))}
-              <SelectItem className="min-h-11" value="otro">Otro</SelectItem>
+              <SelectItem className="min-h-11 sm:min-h-9" value="otro">Otro</SelectItem>
             </SelectContent>
           </Select>
         </div>

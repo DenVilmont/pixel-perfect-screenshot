@@ -91,6 +91,18 @@ with TemporaryDirectory() as tmp:
             form = page.locator("#presupuesto")
             expect(form.get_by_role("heading", name="Solicitar presupuesto")).to_be_in_viewport()
             selector = form.get_by_role("combobox", name="Servicio")
+            client = form.get_by_role("combobox", name="Tipo de cliente")
+            client_before = client.bounding_box()
+            service_before = selector.bounding_box()
+            assert client_before and service_before
+            if width >= 640:
+                assert service_before["width"] > client_before["width"], f"{width}px: service should get more width"
+            client.click()
+            page.get_by_role("option", name="Constructora", exact=True).click()
+            expect(client).to_contain_text("Constructora")
+            assert abs(client.bounding_box()["width"] - client_before["width"]) <= 1
+            if width >= 640:
+                assert client.evaluate("(el) => el.querySelector('span').scrollHeight <= 22"), "Constructora should fit in one line"
             before = selector.bounding_box()
             selector.click()
             long_option = page.get_by_role("option").filter(has_text="Boletines eléctricos")
