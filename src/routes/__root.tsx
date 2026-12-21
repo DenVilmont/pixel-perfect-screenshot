@@ -16,6 +16,7 @@ import { Announcements } from "@/components/site/Announcements";
 import { Footer } from "@/components/site/Footer";
 import { Header } from "@/components/site/Header";
 import { site } from "@/lib/content";
+import { robotsDirective } from "@/lib/seo";
 
 function NotFoundComponent() {
   return (
@@ -88,17 +89,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: site.name },
       { name: "description", content: site.description },
       { name: "author", content: site.name },
+      { name: "robots", content: robotsDirective() },
       { property: "og:title", content: site.name },
       { property: "og:description", content: site.description },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:locale", content: "es_ES" },
+      { property: "og:site_name", content: site.name },
+      { name: "twitter:card", content: "summary" },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "icon", href: "/favicon.png", type: "image/png", sizes: "64x64" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png", sizes: "180x180" },
     ],
   }),
   shellComponent: RootShell,
@@ -150,7 +155,7 @@ function RootComponent() {
         ) : null}
         <Announcements />
         <Header />
-        <main id="contenido" tabIndex={-1} className="flex-1">
+        <main id="contenido" tabIndex={-1} className="flex-1 scroll-mt-24">
           <Outlet />
         </main>
         <Footer />

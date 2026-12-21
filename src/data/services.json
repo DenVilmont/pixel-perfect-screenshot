@@ -8,7 +8,7 @@
       "visible": true,
       "title": "Instalaciones eléctricas en viviendas",
       "description": "Instalaciones nuevas, reformas integrales y renovación de instalaciones antiguas en pisos y viviendas unifamiliares.",
-      "image": "/images/services/viviendas.jpg",
+      "image": "/images/services/viviendas.webp",
       "imageAlt": "Cuadro eléctrico empotrado y toma de corriente en una vivienda en reforma",
       "details": [
         "Renovación de cableado, canalizaciones y circuitos.",
@@ -21,7 +21,7 @@
       "visible": true,
       "title": "Instalaciones en locales comerciales y oficinas",
       "description": "Adecuación eléctrica de locales, oficinas y espacios de pública concurrencia, coordinada con el resto de la obra.",
-      "image": "/images/services/locales.jpg",
+      "image": "/images/services/locales.webp",
       "imageAlt": "Oficina diáfana con bandejas de cableado vistas en el techo",
       "details": [
         "Distribución eléctrica para espacios comerciales y de trabajo.",
@@ -34,7 +34,7 @@
       "visible": true,
       "title": "Instalaciones industriales de baja tensión",
       "description": "Líneas de alimentación, canalizaciones y distribución eléctrica en naves, talleres e instalaciones productivas.",
-      "image": "/images/services/industrial.jpg",
+      "image": "/images/services/industrial.webp",
       "imageAlt": "Bandejas metálicas con cableado de potencia en una nave industrial",
       "details": [
         "Montaje de líneas de baja tensión y bandejas portacables.",
@@ -47,7 +47,7 @@
       "visible": true,
       "title": "Cuadros eléctricos y protecciones",
       "description": "Montaje, ampliación y sustitución de cuadros de distribución, con protecciones seleccionadas para cada circuito.",
-      "image": "/images/services/cuadros.jpg",
+      "image": "/images/services/cuadros.webp",
       "imageAlt": "Interior de un cuadro eléctrico con interruptores automáticos y cableado peinado",
       "details": [
         "Sustitución y ampliación de cuadros existentes.",
@@ -60,7 +60,7 @@
       "visible": true,
       "title": "Verificaciones y mediciones eléctricas",
       "description": "Comprobación de aislamiento, continuidad, diferenciales y resistencia de tierra con equipos de medida específicos.",
-      "image": "/images/services/mediciones.jpg",
+      "image": "/images/services/mediciones.webp",
       "imageAlt": "Medición con un comprobador de instalaciones en los bornes de un cuadro eléctrico",
       "details": [
         "Mediciones de continuidad y aislamiento.",
@@ -73,7 +73,7 @@
       "visible": true,
       "title": "Puestas a tierra",
       "description": "Ejecución, mejora y medición de sistemas de puesta a tierra en edificios, locales e instalaciones industriales.",
-      "image": "/images/services/tierra.jpg",
+      "image": "/images/services/tierra.webp",
       "imageAlt": "Pica de puesta a tierra con conductor de cobre en una arqueta de registro",
       "details": [
         "Instalación y mejora de sistemas de tierra.",
@@ -86,7 +86,7 @@
       "visible": true,
       "title": "Mantenimiento y reparación de averías eléctricas",
       "description": "Mantenimiento programado, localización de averías y reparación de instalaciones existentes.",
-      "image": "/images/services/mantenimiento.jpg",
+      "image": "/images/services/mantenimiento.webp",
       "imageAlt": "Electricista trabajando en un cuadro eléctrico mural",
       "details": [
         "Diagnóstico de problemas eléctricos en instalaciones existentes.",
@@ -99,7 +99,7 @@
       "visible": true,
       "title": "Boletines eléctricos (CIE) y legalización de instalaciones",
       "description": "Certificado de Instalación Eléctrica y documentación técnica para altas, ampliaciones de potencia y legalizaciones.",
-      "image": "/images/services/boletines.jpg",
+      "image": "/images/services/boletines.webp",
       "imageAlt": "Esquema unifilar y documentación técnica sobre una mesa de trabajo",
       "details": [
         "Revisión de la instalación y documentación aplicable.",

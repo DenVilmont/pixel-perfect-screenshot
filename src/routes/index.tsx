@@ -20,7 +20,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    meta: pageMeta("Instalaciones eléctricas profesionales en Madrid", site.description),
+    meta: pageMeta("Electricista en Madrid", site.description),
   }),
   component: Index,
 });
@@ -34,6 +34,8 @@ function Index() {
       <section className="relative isolate overflow-hidden bg-primary text-primary-foreground">
         <img
           src={hero.image}
+          srcSet={hero.imageSmall ? `${hero.imageSmall} 960w, ${hero.image} 1792w` : undefined}
+          sizes="100vw"
           alt={hero.imageAlt}
           width={1792}
           height={1008}

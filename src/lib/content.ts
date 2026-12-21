@@ -63,7 +63,11 @@ function publicAsset(path: string) {
 export const site = {
   ...siteJson,
   logo: { ...siteJson.logo, image: publicAsset(siteJson.logo.image) },
-  hero: { ...siteJson.hero, image: publicAsset(siteJson.hero.image) },
+  hero: {
+    ...siteJson.hero,
+    image: publicAsset(siteJson.hero.image),
+    imageSmall: publicAsset(siteJson.hero.imageSmall),
+  },
   about: { ...siteJson.about, image: publicAsset(siteJson.about.image) },
   navigation: siteJson.navigation as NavItem[],
   footerLinks: siteJson.footerLinks as NavItem[],

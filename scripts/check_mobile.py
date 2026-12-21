@@ -6,6 +6,8 @@ from tempfile import TemporaryDirectory
 from threading import Thread
 import shutil
 import re
+import os
+from urllib.parse import urlparse, unquote
 
 from playwright.sync_api import sync_playwright, expect
 
@@ -14,6 +16,7 @@ OUT = ROOT / "mobile-checks"
 OUT.mkdir(exist_ok=True)
 ROUTES = {"": "Instalaciones eléctricas profesionales en Madrid", "servicios": "Servicios", "proyectos": "Proyectos", "sobre-ed": "Sobre ED", "contacto": "Contacto", "aviso-legal": "Aviso legal", "politica-privacidad": "Política de privacidad"}
 SIZES = [(320, 568), (375, 667), (390, 844), (768, 1024), (1024, 768), (1440, 900)]
+AXE_PATH = os.environ.get("ED_AXE_PATH")
 
 
 def no_overflow(page, label):
@@ -23,6 +26,31 @@ def no_overflow(page, label):
     })""")
     assert result["scroll"] <= result["viewport"] + 1, f"{label}: {result}"
     print(f"PASS {label}: {result}", flush=True)
+
+
+def audit_page(page, width, route):
+    expect(page.locator('meta[name="robots"]')).to_have_attribute("content", "noindex, nofollow")
+    expect(page.locator("html")).to_have_attribute("lang", "es")
+    origin = urlparse(page.url).netloc
+    for href in page.locator("a[href]").evaluate_all("(links) => links.map(a => a.href)"):
+        parsed = urlparse(href)
+        if parsed.netloc == origin and parsed.fragment.startswith("/"):
+            target = unquote(parsed.fragment).split("?", 1)[0].split("#", 1)[0].lstrip("/")
+            assert target in ROUTES, f"Broken internal target: {href}"
+    for img in page.locator("img").all():
+        img.scroll_into_view_if_needed()
+        assert img.evaluate("i => i.decode().then(() => i.naturalWidth > 0)"), f"Image load failed: {img.get_attribute('src')}"
+        assert img.get_attribute("alt") is not None, f"Image has no alt: {img.get_attribute('src')}"
+    page.evaluate("window.scrollTo(0, 0)")
+    if AXE_PATH:
+        if not page.evaluate("Boolean(window.axe)"):
+            page.add_script_tag(path=AXE_PATH)
+        violations = page.evaluate("""async () => {
+            const result = await axe.run(document, {runOnly: {type:"tag", values:["wcag2a","wcag2aa","wcag21a","wcag21aa"]}});
+            return result.violations.map(v => ({id:v.id, nodes:v.nodes.map(n => ({target:n.target, summary:n.failureSummary}))}));
+        }""")
+        assert not violations, f"{width}px /{route} accessibility: {violations}"
+    print(f"PASS {width}px /{route}: links, loaded images, noindex" + (", axe WCAG A/AA" if AXE_PATH else ""), flush=True)
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -56,9 +84,16 @@ with TemporaryDirectory() as tmp:
                 expect(page.locator("header img")).to_be_visible()
                 page.wait_for_function("() => { const i = document.querySelector(\"header img\"); return i?.complete && i.naturalWidth > 0; }")
                 no_overflow(page, f"{width}px /{route}")
+                if width in (390, 1440):
+                    audit_page(page, width, route)
                 if width in (320, 390, 1440) and route in ("", "servicios", "contacto"):
                     page.screenshot(path=str(OUT / f'{width}-{route or "inicio"}.png'), full_page=True)
 
+            page.goto(url)
+            skip = page.get_by_role("link", name="Saltar al contenido")
+            skip.focus()
+            skip.press("Enter")
+            expect(page.locator("main")).to_be_focused()
             if width < 1024:
                 page.goto(url)
                 menu = page.get_by_role("button", name="Abrir menú")

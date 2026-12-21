@@ -29,11 +29,12 @@ jobs:
       - name: Install browser test runner
         run: |
           python -m pip install playwright==1.51.0
+          npm install --prefix "$RUNNER_TEMP/ed-a11y" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
           if ! command -v google-chrome && ! command -v chromium; then
             python -m playwright install --with-deps chromium
           fi
       - name: Responsive browser checks
-        run: python scripts/check_mobile.py
+        run: ED_AXE_PATH="$RUNNER_TEMP/ed-a11y/node_modules/axe-core/axe.min.js" python scripts/check_mobile.py
       - name: Save mobile screenshots
         if: always()
         continue-on-error: true
@@ -46,7 +47,10 @@ jobs:
       - name: Check static output
         run: |
           test -s dist-pages/index.html
-          test -s dist-pages/images/hero.jpg
+          test -s dist-pages/images/hero.webp
+          test -s dist-pages/images/hero-small.webp
+          test -s dist-pages/favicon.png
+          test -s dist-pages/apple-touch-icon.png
           test -s dist-pages/fonts/manrope-latin-wght-normal.woff2
           grep -q 'noindex' dist-pages/index.html
           touch dist-pages/.nojekyll

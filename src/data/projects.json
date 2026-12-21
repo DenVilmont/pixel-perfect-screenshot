@@ -18,7 +18,7 @@
       "title": "Ficha de ejemplo: subcuadro de distribución",
       "description": "Ejemplo de ficha para un cuadro eléctrico. Aquí se describirá el alcance del trabajo realizado.",
       "technical": ["Tipo de cuadro y montaje", "Protecciones instaladas", "Canalización empleada"],
-      "image": "/images/projects/demo-1.jpg",
+      "image": "/images/projects/demo-1.webp",
       "imageAlt": "Imagen de demostración de un subcuadro eléctrico de superficie"
     },
     {
@@ -29,7 +29,7 @@
       "title": "Ficha de ejemplo: instalación en vivienda",
       "description": "Ejemplo de ficha para una instalación en vivienda. Aquí se describirá el alcance del trabajo realizado.",
       "technical": ["Grado de electrificación", "Número de circuitos", "Tipo de canalización"],
-      "image": "/images/projects/demo-2.jpg",
+      "image": "/images/projects/demo-2.webp",
       "imageAlt": "Imagen de demostración de canalizaciones eléctricas en una vivienda en obra"
     },
     {
@@ -40,7 +40,7 @@
       "title": "Ficha de ejemplo: distribución en nave industrial",
       "description": "Ejemplo de ficha para una instalación industrial. Aquí se describirá el alcance del trabajo realizado.",
       "technical": ["Potencia instalada", "Sistema de bandejas", "Secciones de cableado"],
-      "image": "/images/projects/demo-3.jpg",
+      "image": "/images/projects/demo-3.webp",
       "imageAlt": "Imagen de demostración de una bandeja de cableado en una nave industrial"
     }
   ]

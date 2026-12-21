@@ -3,6 +3,9 @@
   "shortName": "ED",
   "descriptor": "Instalaciones Eléctricas",
   "description": "Montaje, mantenimiento y renovación de instalaciones eléctricas de baja tensión en viviendas, locales comerciales e industrias de Madrid.",
+  "seo": {
+    "allowIndexing": false
+  },
   "logo": {
     "image": "/images/ed-mark.webp",
     "alt": "ED Instalaciones Eléctricas"
@@ -42,7 +45,8 @@
     "eyebrow": "Baja tensión · Madrid",
     "title": "Instalaciones eléctricas profesionales en Madrid",
     "subtitle": "Montaje, mantenimiento y renovación de instalaciones eléctricas en viviendas, locales comerciales e industrias.",
-    "image": "/images/hero.jpg",
+    "image": "/images/hero.webp",
+    "imageSmall": "/images/hero-small.webp",
     "imageAlt": "Sala técnica con cuadros eléctricos de distribución y bandejas de cableado ordenadas"
   },
   "highlights": [
@@ -67,7 +71,7 @@
   "about": {
     "title": "Sobre ED",
     "lead": "Una actividad profesional independiente especializada en instalaciones eléctricas de baja tensión.",
-    "image": "/images/sobre.jpg",
+    "image": "/images/sobre.webp",
     "imageAlt": "Maletín de herramientas de electricista con destornilladores aislados sobre un banco de trabajo",
     "paragraphs": [
       "ED nace con un planteamiento sencillo: hacer instalaciones eléctricas con rigor técnico, de forma ordenada y con una comunicación clara con el cliente en cada fase del trabajo.",
