@@ -5,9 +5,9 @@ import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 
 export function ContactCta() {
   return (
-    <section className="py-20 md:py-28">
+    <section className="py-12 md:py-16">
       <div className="container-page">
-        <div className="reveal grid gap-12 rounded-md bg-primary p-8 text-primary-foreground md:p-14 lg:grid-cols-2">
+        <div className="reveal grid gap-12 rounded-md bg-primary p-6 text-primary-foreground md:p-10 lg:grid-cols-2">
           <div>
             <Eyebrow onDark>Contacto</Eyebrow>
             <h2 className="mt-4 text-3xl leading-tight font-extrabold md:text-4xl">

@@ -66,7 +66,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
             Reintentar
           </button>
           <a
-            href="/"
+            href={import.meta.env.BASE_URL}
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
             Volver al inicio
@@ -108,6 +108,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  if (import.meta.env.VITE_ED_DEMO === "true") return <>{children}</>;
+
   return (
     <html lang="es">
       <head>
@@ -129,14 +131,26 @@ function RootComponent() {
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <a
         href="#contenido"
+        onClick={(event) => {
+          if (import.meta.env.VITE_ED_DEMO !== "true") return;
+          event.preventDefault();
+          const main = document.getElementById("contenido");
+          main?.focus();
+          main?.scrollIntoView();
+        }}
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-sm focus:bg-highlight focus:px-4 focus:py-2 focus:font-bold focus:text-highlight-foreground"
       >
         Saltar al contenido
       </a>
       <div className="flex min-h-screen flex-col">
+        {import.meta.env.VITE_ED_DEMO === "true" ? (
+          <aside className="bg-highlight px-4 py-2 text-center text-sm font-bold text-highlight-foreground" aria-label="Versión de demostración">
+            {site.preview.notice}
+          </aside>
+        ) : null}
         <Announcements />
         <Header />
-        <main id="contenido" className="flex-1">
+        <main id="contenido" tabIndex={-1} className="flex-1">
           <Outlet />
         </main>
         <Footer />

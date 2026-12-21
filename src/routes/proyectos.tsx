@@ -32,7 +32,7 @@ function ProjectsPage() {
   return (
     <>
       <PageHeader eyebrow="Proyectos" title={projectsContent.title} intro={projectsContent.intro} />
-      <section className="py-16 md:py-24">
+      <section className="py-10 md:py-14">
         <div className="container-page">
           {projects.some((project) => project.demo) ? (
             <p className="mb-10 max-w-3xl border-l-2 border-highlight pl-4 text-sm text-muted-foreground">

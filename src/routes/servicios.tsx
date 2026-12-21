@@ -20,7 +20,7 @@ function ServicesPage() {
   return (
     <>
       <PageHeader eyebrow="Servicios" title={servicesContent.title} intro={servicesContent.intro} />
-      <section className="py-16 md:py-24">
+      <section className="py-10 md:py-14">
         <div className="container-page">
           <h2 className="sr-only">Catálogo de servicios</h2>
           <ServicesGrid />

@@ -30,6 +30,7 @@ export interface Service {
   description: string;
   image: string;
   imageAlt: string;
+  details?: string[];
 }
 
 export interface Project {
@@ -52,8 +53,18 @@ export interface Qualification {
   value: string;
 }
 
+/** Public assets must work under a GitHub Pages project subdirectory. */
+function publicAsset(path: string) {
+  return path.startsWith("/") && !path.startsWith("//")
+    ? `${import.meta.env.BASE_URL}${path.slice(1)}`
+    : path;
+}
+
 export const site = {
   ...siteJson,
+  logo: { ...siteJson.logo, image: publicAsset(siteJson.logo.image) },
+  hero: { ...siteJson.hero, image: publicAsset(siteJson.hero.image) },
+  about: { ...siteJson.about, image: publicAsset(siteJson.about.image) },
   navigation: siteJson.navigation as NavItem[],
   footerLinks: siteJson.footerLinks as NavItem[],
 };
@@ -61,10 +72,13 @@ export const site = {
 export const servicesContent = servicesJson;
 export const services: Service[] = [...servicesJson.services]
   .filter((service) => service.visible)
-  .sort((a, b) => a.order - b.order);
+  .sort((a, b) => a.order - b.order)
+  .map((service) => ({ ...service, image: publicAsset(service.image) }));
 
 export const projectsContent = projectsJson;
-export const projects: Project[] = projectsJson.projects.filter((project) => project.visible);
+export const projects: Project[] = projectsJson.projects
+  .filter((project) => project.visible)
+  .map((project) => ({ ...project, image: publicAsset(project.image) }));
 export const projectCategories = projectsJson.categories.filter((category) =>
   projects.some((project) => project.category === category.id),
 );
