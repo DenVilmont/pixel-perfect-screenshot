@@ -41,8 +41,8 @@ function Index() {
           decoding="async"
           className="absolute inset-0 -z-20 size-full object-cover"
         />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-primary/70" />
-        <div className="container-page py-24 md:py-36 lg:py-44">
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-primary/65" />
+        <div className="container-page py-20 md:py-28 lg:py-36">
           <div className="max-w-3xl">
             <Eyebrow onDark>{hero.eyebrow}</Eyebrow>
             <h1 className="mt-6 text-4xl leading-[1.08] font-extrabold sm:text-5xl lg:text-6xl">
@@ -70,7 +70,7 @@ function Index() {
         </ul>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="py-14 md:py-20">
         <div className="container-page grid gap-12 lg:grid-cols-2 lg:gap-20">
           <div className="reveal">
             <Eyebrow>{intro.eyebrow}</Eyebrow>
@@ -105,7 +105,7 @@ function Index() {
         </div>
       </section>
 
-      <section className="bg-secondary py-20 md:py-28">
+      <section className="bg-secondary py-14 md:py-20">
         <div className="container-page">
           <SectionHeading
             eyebrow="Servicios"
@@ -126,7 +126,7 @@ function Index() {
         </div>
       </section>
 
-      <section className="bg-primary py-20 text-primary-foreground md:py-28">
+      <section className="bg-primary py-14 text-primary-foreground md:py-20">
         <div className="container-page">
           <SectionHeading
             onDark
@@ -140,7 +140,7 @@ function Index() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="py-14 md:py-20">
         <div className="container-page">
           <SectionHeading
             eyebrow="Proyectos"
@@ -168,7 +168,7 @@ function Index() {
         </div>
       </section>
 
-      <section className="bg-secondary py-20 md:py-28">
+      <section className="bg-secondary py-14 md:py-20">
         <div className="container-page grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-20">
           <div className="reveal">
             <Eyebrow>Zona de actuación</Eyebrow>

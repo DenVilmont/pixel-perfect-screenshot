@@ -30,6 +30,7 @@ export interface Service {
   description: string;
   image: string;
   imageAlt: string;
+  details?: string[];
 }
 
 export interface Project {

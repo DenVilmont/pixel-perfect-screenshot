@@ -31,11 +31,15 @@ export function SectionHeading({
   as?: "h1" | "h2";
   action?: ReactNode;
 }) {
+  const showEyebrow =
+    eyebrow && !title.toLocaleLowerCase("es").includes(eyebrow.toLocaleLowerCase("es"));
   return (
     <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
       <div className="max-w-2xl">
-        {eyebrow ? <Eyebrow onDark={onDark}>{eyebrow}</Eyebrow> : null}
-        <Tag className="mt-4 text-3xl leading-tight font-extrabold md:text-4xl">{title}</Tag>
+        {showEyebrow ? <Eyebrow onDark={onDark}>{eyebrow}</Eyebrow> : null}
+        <Tag className={cn("text-3xl leading-tight font-extrabold md:text-4xl", showEyebrow && "mt-4")}>
+          {title}
+        </Tag>
         {intro ? (
           <p
             className={cn(
@@ -62,13 +66,18 @@ export function PageHeader({
   title: string;
   intro?: string;
 }) {
+  const showEyebrow = eyebrow.toLocaleLowerCase("es") !== title.toLocaleLowerCase("es");
   return (
     <section className="border-b bg-secondary">
-      <div className="container-page py-14 md:py-20">
-        <Eyebrow>{eyebrow}</Eyebrow>
-        <h1 className="mt-4 max-w-3xl text-4xl leading-tight font-extrabold md:text-5xl">{title}</h1>
+      <div className="container-page py-9 md:py-12">
+        {showEyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
+        <h1
+          className={cn("max-w-3xl text-4xl leading-tight font-extrabold md:text-5xl", showEyebrow && "mt-4")}
+        >
+          {title}
+        </h1>
         {intro ? (
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">{intro}</p>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">{intro}</p>
         ) : null}
       </div>
     </section>

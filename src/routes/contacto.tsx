@@ -27,7 +27,7 @@ function ContactPage() {
         title="Contacto"
         intro="Explica qué instalación necesitas y recibirás una valoración técnica y un presupuesto."
       />
-      <section className="py-16 md:py-24">
+      <section className="py-10 md:py-14">
         <div className="container-page grid gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div className="grid content-start gap-12">
             <div>

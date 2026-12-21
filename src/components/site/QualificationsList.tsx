@@ -11,14 +11,9 @@ export function QualificationsList({ onDark = false }: { onDark?: boolean }) {
         onDark ? "border-primary-foreground/15 bg-primary-foreground/15" : "bg-border",
       )}
     >
-      {qualifications.map((item, index) => (
+      {qualifications.map((item) => (
         <li key={item.id} className={cn("p-6", onDark ? "bg-primary" : "bg-card")}>
-          <p className="text-xs font-bold tracking-wider text-highlight tabular-nums">
-            <span className={cn(!onDark && "text-muted-foreground")}>
-              {String(index + 1).padStart(2, "0")}
-            </span>
-          </p>
-          <h3 className="mt-3 text-lg font-bold">{item.title}</h3>
+          <h3 className="text-lg font-bold">{item.title}</h3>
           <p
             className={cn(
               "mt-2 text-sm leading-relaxed",

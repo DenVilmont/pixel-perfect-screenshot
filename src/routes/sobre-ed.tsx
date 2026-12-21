@@ -22,7 +22,7 @@ function AboutPage() {
     <>
       <PageHeader eyebrow="Sobre ED" title={about.title} intro={about.lead} />
 
-      <section className="py-16 md:py-24">
+      <section className="py-10 md:py-14">
         <div className="container-page grid gap-12 lg:grid-cols-[1fr_0.8fr] lg:gap-20">
           <div>
             <h2 className="text-3xl leading-tight font-extrabold">Cómo trabaja ED</h2>
@@ -57,7 +57,7 @@ function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-secondary py-16 md:py-24">
+      <section className="bg-secondary py-10 md:py-14">
         <div className="container-page">
           <SectionHeading
             eyebrow="Cualificación"
