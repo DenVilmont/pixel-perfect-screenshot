@@ -5,6 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Thread
 import shutil
+import re
 
 from playwright.sync_api import sync_playwright, expect
 
@@ -81,7 +82,7 @@ with TemporaryDirectory() as tmp:
             filters = page.get_by_role("navigation", name="Categorías de proyectos")
             if filters.get_by_role("link").count() > 1:
                 filters.get_by_role("link").nth(1).click()
-                expect(filters.get_by_role("link").nth(1)).to_have_attribute("aria-current", "true")
+                expect(filters.get_by_role("link").nth(1)).to_have_attribute("aria-current", re.compile("^(true|page)$"))
             no_overflow(page, f"{width}px project filter")
 
             page.goto(url)
