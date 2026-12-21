@@ -25,3 +25,9 @@ bun install
 bun run dev
 bun run test
 ```
+
+## Vista previa en GitHub Pages
+
+`bun run build:pages` genera una aplicación estática de demostración en `dist-pages/` usando las mismas rutas, componentes y datos. Utiliza navegación por hash para funcionar desde cualquier subdirectorio de GitHub Pages sin un servidor. La versión de Lovable mantiene su configuración original. La vista previa muestra un aviso y tiene noindex; no debe usarse como web comercial oficial. No publicar datos privados en el repositorio.
+
+El workflow de GitHub Actions construye y comprueba la vista previa; la publicación sólo se realiza desde `main` y requiere habilitar Pages con origen GitHub Actions. No se envían solicitudes del formulario.

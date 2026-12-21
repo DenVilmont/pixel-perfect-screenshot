@@ -22,7 +22,7 @@ describe("ServicesGrid", () => {
       expect(disclosure.open).toBe(false);
       expect(disclosure.querySelector("summary")).toHaveTextContent(servicesContent.detailsLabel);
       disclosure.open = true;
-      for (const detail of detailedServices[index].details ?? []) {
+      for (const detail of detailedServices[index]?.details ?? []) {
         expect(within(disclosure).getByText(detail)).toBeInTheDocument();
       }
     });
