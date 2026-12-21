@@ -34,6 +34,7 @@ jobs:
           grep -q 'noindex' dist-pages/index.html
           touch dist-pages/.nojekyll
       - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
           path: dist-pages
 
