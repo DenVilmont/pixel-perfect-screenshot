@@ -30,6 +30,7 @@
         "Instalaciones para apertura, reforma o cambio de distribución del local.",
         "Canalizaciones, cableado y circuitos de alimentación para puestos de trabajo y equipos.",
         "Cuadros de distribución, protecciones y circuitos de alumbrado y fuerza.",
+        "Instalación, sustitución y mantenimiento del alumbrado de emergencia, incluidas las comprobaciones de funcionamiento.",
         "Adaptación de la instalación a nuevas necesidades de potencia y uso.",
         "Adecuación a los requisitos específicos del local según su actividad y documentación técnica."
       ]
@@ -54,11 +55,13 @@
       "id": "cuadros",
       "order": 4,
       "visible": true,
-      "title": "Cuadros eléctricos y protecciones",
-      "description": "Montaje, sustitución y ampliación de cuadros eléctricos para viviendas, comercios e industria, con protecciones adecuadas a los circuitos y a las características de la instalación.",
+      "title": "Cuadros eléctricos a medida y protecciones",
+      "description": "Montaje y cableado de cuadros eléctricos bajo pedido para viviendas, comercios e industria. Suministro del cuadro montado sin instalación en obra o servicio completo con instalación y conexionado, según las especificaciones de cada encargo.",
       "image": "/images/services/cuadros.webp",
       "imageAlt": "Interior de un cuadro eléctrico con interruptores automáticos y cableado peinado",
       "details": [
+        "Montaje a medida de cuadros monofásicos y trifásicos de distribución, protección y maniobra.",
+        "Suministro de cuadros montados y cableados bajo pedido, con o sin instalación en obra.",
         "Montaje de cuadros nuevos y sustitución de cuadros deteriorados u obsoletos.",
         "Instalación de protecciones magnetotérmicas, diferenciales y contra sobretensiones, según proceda.",
         "Ampliación y reorganización de circuitos existentes.",

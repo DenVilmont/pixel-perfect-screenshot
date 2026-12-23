@@ -10,7 +10,7 @@ export const Route = createFileRoute("/servicios")({
   head: () => ({
     meta: pageMeta(
       "Servicios de instalaciones eléctricas en Madrid",
-      "Instalaciones en viviendas, locales, oficinas e industria, cuadros eléctricos, verificaciones, puestas a tierra, mantenimiento y boletines eléctricos (CIE).",
+      "Instalaciones en viviendas, locales, oficinas e industria, cuadros eléctricos a medida, alumbrado de emergencia, verificaciones, puestas a tierra, mantenimiento y boletines eléctricos (CIE).",
     ),
   }),
   component: ServicesPage,
