@@ -1,47 +1,152 @@
 {
   "title": "Proyectos",
-  "intro": "Galería de trabajos realizados. Se irá completando con fotografías reales y su descripción técnica.",
+  "intro": "Selección de trabajos reales de montaje, cableado y distribución eléctrica, con fotografías de distintas fases de ejecución.",
   "demoNotice": "Las fichas que aparecen a continuación son ejemplos de demostración: muestran el formato de la galería y no corresponden a trabajos realizados por ED.",
   "demoLabel": "Imagen de demostración",
   "categories": [
-    { "id": "viviendas", "label": "Viviendas" },
-    { "id": "locales-oficinas", "label": "Locales y oficinas" },
-    { "id": "industrial", "label": "Industrial" },
-    { "id": "cuadros", "label": "Cuadros eléctricos" }
+    {
+      "id": "viviendas",
+      "label": "Viviendas"
+    },
+    {
+      "id": "locales-oficinas",
+      "label": "Locales y oficinas"
+    },
+    {
+      "id": "industrial",
+      "label": "Industrial"
+    },
+    {
+      "id": "cuadros",
+      "label": "Cuadros eléctricos"
+    }
   ],
   "projects": [
     {
-      "id": "ejemplo-cuadro",
+      "id": "armario-distribucion-industrial",
       "visible": true,
-      "demo": true,
-      "category": "cuadros",
-      "title": "Ficha de ejemplo: subcuadro de distribución",
-      "description": "Ejemplo de ficha para un cuadro eléctrico. Aquí se describirá el alcance del trabajo realizado.",
-      "technical": ["Tipo de cuadro y montaje", "Protecciones instaladas", "Canalización empleada"],
-      "image": "/images/projects/demo-1.webp",
-      "imageAlt": "Imagen de demostración de un subcuadro eléctrico de superficie"
-    },
-    {
-      "id": "ejemplo-vivienda",
-      "visible": true,
-      "demo": true,
-      "category": "viviendas",
-      "title": "Ficha de ejemplo: instalación en vivienda",
-      "description": "Ejemplo de ficha para una instalación en vivienda. Aquí se describirá el alcance del trabajo realizado.",
-      "technical": ["Grado de electrificación", "Número de circuitos", "Tipo de canalización"],
-      "image": "/images/projects/demo-2.webp",
-      "imageAlt": "Imagen de demostración de canalizaciones eléctricas en una vivienda en obra"
-    },
-    {
-      "id": "ejemplo-industrial",
-      "visible": true,
-      "demo": true,
+      "demo": false,
       "category": "industrial",
-      "title": "Ficha de ejemplo: distribución en nave industrial",
-      "description": "Ejemplo de ficha para una instalación industrial. Aquí se describirá el alcance del trabajo realizado.",
-      "technical": ["Potencia instalada", "Sistema de bandejas", "Secciones de cableado"],
-      "image": "/images/projects/demo-3.webp",
-      "imageAlt": "Imagen de demostración de una bandeja de cableado en una nave industrial"
+      "title": "Montaje de armario de distribución industrial",
+      "description": "Montaje y cableado de un armario eléctrico de distribución con varios compartimentos, embarrado de cobre y protecciones de baja tensión.",
+      "technical": [
+        "Montaje de aparamenta y embarrado",
+        "Conexión de conductores de potencia",
+        "Organización del cableado interior"
+      ],
+      "image": "/images/projects/armario-industrial-01.webp",
+      "imageAlt": "Vista general del armario de distribución con embarrado y protecciones",
+      "gallery": [
+        {
+          "image": "/images/projects/armario-industrial-02.webp",
+          "imageAlt": "Armario de distribución durante el montaje"
+        },
+        {
+          "image": "/images/projects/armario-industrial-03.webp",
+          "imageAlt": "Armario de distribución con conductores de alimentación conectados"
+        },
+        {
+          "image": "/images/projects/armario-industrial-04.webp",
+          "imageAlt": "Detalle de la conexión de conductores de potencia"
+        },
+        {
+          "image": "/images/projects/armario-industrial-05.webp",
+          "imageAlt": "Detalle del conexionado de las barras de cobre"
+        }
+      ]
+    },
+    {
+      "id": "cuadro-vivienda",
+      "visible": true,
+      "demo": false,
+      "category": "viviendas",
+      "title": "Cuadro eléctrico de vivienda",
+      "description": "Montaje de un cuadro empotrado con circuitos diferenciados para alumbrado, tomas, cocina, electrodomésticos y climatización.",
+      "technical": [
+        "Protecciones magnetotérmicas y diferenciales",
+        "Distribución de conductores y bornes",
+        "Identificación de circuitos y cierre del cuadro"
+      ],
+      "image": "/images/projects/cuadro-vivienda-01.webp",
+      "imageAlt": "Vista del interior del cuadro empotrado de vivienda",
+      "gallery": [
+        {
+          "image": "/images/projects/cuadro-vivienda-02.webp",
+          "imageAlt": "Cuadro terminado con circuitos identificados"
+        },
+        {
+          "image": "/images/projects/cuadro-vivienda-03.webp",
+          "imageAlt": "Vista general del montaje interior del cuadro"
+        },
+        {
+          "image": "/images/projects/cuadro-vivienda-04.webp",
+          "imageAlt": "Detalle de los bornes de distribución y protecciones superiores"
+        },
+        {
+          "image": "/images/projects/cuadro-vivienda-05.webp",
+          "imageAlt": "Detalle de los dispositivos modulares y el cableado"
+        },
+        {
+          "image": "/images/projects/cuadro-vivienda-06.webp",
+          "imageAlt": "Detalle de la distribución de los circuitos inferiores"
+        }
+      ]
+    },
+    {
+      "id": "cuadro-distribucion",
+      "visible": true,
+      "demo": false,
+      "category": "cuadros",
+      "title": "Cuadro de distribución modular",
+      "description": "Montaje de un cuadro eléctrico con varias filas de protecciones, bornes de distribución y cableado organizado.",
+      "technical": [
+        "Aparamenta modular sobre carril DIN",
+        "Distribución de neutro y protección",
+        "Identificación de circuitos"
+      ],
+      "image": "/images/projects/cuadro-distribucion-01.webp",
+      "imageAlt": "Interior del cuadro de distribución modular con protecciones y bornes",
+      "gallery": []
+    },
+    {
+      "id": "armario-maniobra",
+      "visible": true,
+      "demo": false,
+      "category": "industrial",
+      "title": "Armario de maniobra eléctrica",
+      "description": "Conexionado de un armario con contactores de potencia, fuente de alimentación y elementos auxiliares de mando.",
+      "technical": [
+        "Contactores de potencia",
+        "Cableado de alimentación y mando",
+        "Conexión de elementos auxiliares"
+      ],
+      "image": "/images/projects/armario-maniobra-01.webp",
+      "imageAlt": "Armario con contactores de potencia y componentes de mando",
+      "gallery": []
+    },
+    {
+      "id": "cajas-derivacion",
+      "visible": true,
+      "demo": false,
+      "category": "viviendas",
+      "title": "Cableado y conexiones en cajas de derivación",
+      "description": "Trabajos de conexión y distribución de conductores en cajas empotradas, fotografiados durante la ejecución.",
+      "technical": [
+        "Conexionado de conductores",
+        "Distribución en cajas empotradas"
+      ],
+      "image": "/images/projects/caja-derivacion-01.webp",
+      "imageAlt": "Conexiones de conductores en caja empotrada",
+      "gallery": [
+        {
+          "image": "/images/projects/caja-derivacion-02.webp",
+          "imageAlt": "Vista de la caja de derivación en la pared"
+        },
+        {
+          "image": "/images/projects/caja-derivacion-03.webp",
+          "imageAlt": "Detalle de las conexiones dentro de la caja"
+        }
+      ]
     }
   ]
 }

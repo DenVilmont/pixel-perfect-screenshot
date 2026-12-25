@@ -43,6 +43,7 @@ export interface Project {
   technical: string[];
   image: string;
   imageAlt: string;
+  gallery?: { image: string; imageAlt: string }[];
 }
 
 export interface Qualification {
@@ -82,7 +83,11 @@ export const services: Service[] = [...servicesJson.services]
 export const projectsContent = projectsJson;
 export const projects: Project[] = projectsJson.projects
   .filter((project) => project.visible)
-  .map((project) => ({ ...project, image: publicAsset(project.image) }));
+  .map((project) => ({
+    ...project,
+    image: publicAsset(project.image),
+    gallery: project.gallery.map((photo) => ({ ...photo, image: publicAsset(photo.image) })),
+  }));
 export const projectCategories = projectsJson.categories.filter((category) =>
   projects.some((project) => project.category === category.id),
 );
